@@ -1,0 +1,12 @@
+@model Student
+@{ ViewData["Title"] = "Студент профилі"; }
+<h1>@Model.FirstName @Model.LastName</h1>
+<p>@Model.Specialty</p>
+<div class="mt-3 d-flex gap-2">
+    @if (User.IsInRole("Admin"))
+    {
+        <a class="btn btn-outline-primary" asp-action="Edit" asp-route-id="@Model.Id">Өңдеу</a>
+        <a class="btn btn-outline-danger" asp-action="Delete" asp-route-id="@Model.Id">Жою</a>
+    }
+    <a class="btn btn-outline-secondary" asp-action="Index">Тізім</a>
+</div>

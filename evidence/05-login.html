@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="kk">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>&#x41A;&#x456;&#x440;&#x443; — Студенттер тізілімі</title>
+    <link rel="stylesheet" href="../wwwroot/lib/bootstrap/dist/css/bootstrap.min.css">
+</head>
+<body class="bg-light">
+<header class="border-bottom bg-white">
+    <nav class="container d-flex flex-wrap align-items-center gap-3 py-3" aria-label="Негізгі мәзір">
+        <a class="fw-bold text-decoration-none" href="/">Студенттер тізілімі</a>
+        <a href="/Students">Тізім</a>
+            <a href="/Account/Login">Кіру</a>
+            <a href="/Account/Register">Тіркелу</a>
+    </nav>
+</header>
+<main class="container py-4">
+    <h1>Жүйеге кіру</h1>
+<form class="col-md-6" method="post" action="/Account/Login">
+    <div class="text-danger validation-summary-errors" role="alert"><ul><li>&#x41F;&#x43E;&#x448;&#x442;&#x430; &#x43D;&#x435;&#x43C;&#x435;&#x441;&#x435; &#x49B;&#x4B1;&#x43F;&#x438;&#x44F;&#x441;&#x4E9;&#x437; &#x49B;&#x430;&#x442;&#x435;. &#x411;&#x456;&#x440;&#x43D;&#x435;&#x448;&#x435; &#x440;&#x435;&#x442; &#x49B;&#x430;&#x442;&#x435; &#x435;&#x43D;&#x433;&#x456;&#x437;&#x441;&#x435;&#x4A3;&#x456;&#x437;, &#x43A;&#x435;&#x439;&#x456;&#x43D;&#x456;&#x440;&#x435;&#x43A; &#x49B;&#x430;&#x439;&#x442;&#x430;&#x43B;&#x430;&#x43F; &#x43A;&#x4E9;&#x440;&#x456;&#x4A3;&#x456;&#x437;.</li>
+</ul></div>
+    <div class="mb-3"><label for="Email">&#x42D;&#x43B;&#x435;&#x43A;&#x442;&#x440;&#x43E;&#x43D;&#x434;&#x44B;&#x49B; &#x43F;&#x43E;&#x448;&#x442;&#x430;</label><input class="form-control" autocomplete="username" type="email" data-val="true" data-val-email="&#x41F;&#x43E;&#x448;&#x442;&#x430; &#x43F;&#x456;&#x448;&#x456;&#x43C;&#x456; &#x436;&#x430;&#x440;&#x430;&#x43C;&#x441;&#x44B;&#x437;." data-val-length="The field &#x42D;&#x43B;&#x435;&#x43A;&#x442;&#x440;&#x43E;&#x43D;&#x434;&#x44B;&#x49B; &#x43F;&#x43E;&#x448;&#x442;&#x430; must be a string with a maximum length of 254." data-val-length-max="254" data-val-required="&#x41F;&#x43E;&#x448;&#x442;&#x430; &#x43C;&#x435;&#x43A;&#x435;&#x43D;&#x436;&#x430;&#x439;&#x44B;&#x43D; &#x435;&#x43D;&#x433;&#x456;&#x437;&#x456;&#x4A3;&#x456;&#x437;." id="Email" maxlength="254" name="Email" value="admin@example.test"><span class="text-danger field-validation-valid" data-valmsg-for="Email" data-valmsg-replace="true"></span></div>
+    <div class="mb-3"><label for="Password">&#x49A;&#x4B1;&#x43F;&#x438;&#x44F;&#x441;&#x4E9;&#x437;</label><input class="form-control" autocomplete="current-password" type="password" data-val="true" data-val-length="The field &#x49A;&#x4B1;&#x43F;&#x438;&#x44F;&#x441;&#x4E9;&#x437; must be a string with a maximum length of 128." data-val-length-max="128" data-val-required="&#x49A;&#x4B1;&#x43F;&#x438;&#x44F;&#x441;&#x4E9;&#x437;&#x434;&#x456; &#x435;&#x43D;&#x433;&#x456;&#x437;&#x456;&#x4A3;&#x456;&#x437;." id="Password" maxlength="128" name="Password"><span class="text-danger field-validation-valid" data-valmsg-for="Password" data-valmsg-replace="true"></span></div>
+    <button class="btn btn-primary">Кіру</button>
+</form>
+
+</main>
+ 
+
+ 
+</body>
+</html>

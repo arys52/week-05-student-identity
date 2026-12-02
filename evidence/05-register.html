@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="kk">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>&#x422;&#x456;&#x440;&#x43A;&#x435;&#x43B;&#x443; — Студенттер тізілімі</title>
+    <link rel="stylesheet" href="../wwwroot/lib/bootstrap/dist/css/bootstrap.min.css">
+</head>
+<body class="bg-light">
+<header class="border-bottom bg-white">
+    <nav class="container d-flex flex-wrap align-items-center gap-3 py-3" aria-label="Негізгі мәзір">
+        <a class="fw-bold text-decoration-none" href="/">Студенттер тізілімі</a>
+        <a href="/Students">Тізім</a>
+            <a href="/Account/Login">Кіру</a>
+            <a href="/Account/Register">Тіркелу</a>
+    </nav>
+</header>
+<main class="container py-4">
+    <h1>Тіркелу</h1>
+<form class="col-md-6" method="post" action="/Account/Register">
+    <div class="text-danger validation-summary-valid" role="alert" data-valmsg-summary="true"><ul><li style="display:none"></li>
+</ul></div>
+    <div class="mb-3"><label for="FirstName">&#x410;&#x442;&#x44B;</label><input class="form-control" autocomplete="given-name" type="text" data-val="true" data-val-length="The field &#x410;&#x442;&#x44B; must be a string with a maximum length of 80." data-val-length-max="80" data-val-required="&#x410;&#x442;&#x44B;&#x4A3;&#x44B;&#x437;&#x434;&#x44B; &#x435;&#x43D;&#x433;&#x456;&#x437;&#x456;&#x4A3;&#x456;&#x437;." id="FirstName" maxlength="80" name="FirstName" value=""><span class="text-danger field-validation-valid" data-valmsg-for="FirstName" data-valmsg-replace="true"></span></div>
+    <div class="mb-3"><label for="LastName">&#x422;&#x435;&#x433;&#x456;</label><input class="form-control" autocomplete="family-name" type="text" data-val="true" data-val-length="The field &#x422;&#x435;&#x433;&#x456; must be a string with a maximum length of 80." data-val-length-max="80" data-val-required="&#x422;&#x435;&#x433;&#x456;&#x4A3;&#x456;&#x437;&#x434;&#x456; &#x435;&#x43D;&#x433;&#x456;&#x437;&#x456;&#x4A3;&#x456;&#x437;." id="LastName" maxlength="80" name="LastName" value=""><span class="text-danger field-validation-valid" data-valmsg-for="LastName" data-valmsg-replace="true"></span></div>
+    <div class="mb-3"><label for="Email">&#x42D;&#x43B;&#x435;&#x43A;&#x442;&#x440;&#x43E;&#x43D;&#x434;&#x44B;&#x49B; &#x43F;&#x43E;&#x448;&#x442;&#x430;</label><input class="form-control" autocomplete="email" type="email" data-val="true" data-val-email="&#x41F;&#x43E;&#x448;&#x442;&#x430; &#x43F;&#x456;&#x448;&#x456;&#x43C;&#x456; &#x436;&#x430;&#x440;&#x430;&#x43C;&#x441;&#x44B;&#x437;." data-val-length="The field &#x42D;&#x43B;&#x435;&#x43A;&#x442;&#x440;&#x43E;&#x43D;&#x434;&#x44B;&#x49B; &#x43F;&#x43E;&#x448;&#x442;&#x430; must be a string with a maximum length of 254." data-val-length-max="254" data-val-required="&#x41F;&#x43E;&#x448;&#x442;&#x430; &#x43C;&#x435;&#x43A;&#x435;&#x43D;&#x436;&#x430;&#x439;&#x44B;&#x43D; &#x435;&#x43D;&#x433;&#x456;&#x437;&#x456;&#x4A3;&#x456;&#x437;." id="Email" maxlength="254" name="Email" value=""><span class="text-danger field-validation-valid" data-valmsg-for="Email" data-valmsg-replace="true"></span></div>
+    <div class="mb-3"><label for="Password">&#x49A;&#x4B1;&#x43F;&#x438;&#x44F;&#x441;&#x4E9;&#x437;</label><input class="form-control" autocomplete="new-password" type="password" data-val="true" data-val-length="&#x49A;&#x4B1;&#x43F;&#x438;&#x44F;&#x441;&#x4E9;&#x437; 12&#x2013;128 &#x442;&#x430;&#x4A3;&#x431;&#x430; &#x431;&#x43E;&#x43B;&#x443;&#x44B; &#x43A;&#x435;&#x440;&#x435;&#x43A;." data-val-length-max="128" data-val-length-min="12" data-val-required="&#x49A;&#x4B1;&#x43F;&#x438;&#x44F;&#x441;&#x4E9;&#x437;&#x434;&#x456; &#x435;&#x43D;&#x433;&#x456;&#x437;&#x456;&#x4A3;&#x456;&#x437;." id="Password" maxlength="128" name="Password"><span class="text-danger field-validation-valid" data-valmsg-for="Password" data-valmsg-replace="true"></span></div>
+    <div class="mb-3"><label for="ConfirmPassword">&#x49A;&#x4B1;&#x43F;&#x438;&#x44F;&#x441;&#x4E9;&#x437;&#x434;&#x456; &#x440;&#x430;&#x441;&#x442;&#x430;&#x4A3;&#x44B;&#x437;</label><input class="form-control" autocomplete="new-password" type="password" data-val="true" data-val-equalto="&#x49A;&#x4B1;&#x43F;&#x438;&#x44F;&#x441;&#x4E9;&#x437;&#x434;&#x435;&#x440; &#x441;&#x4D9;&#x439;&#x43A;&#x435;&#x441; &#x435;&#x43C;&#x435;&#x441;." data-val-equalto-other="*.Password" data-val-required="&#x49A;&#x4B1;&#x43F;&#x438;&#x44F;&#x441;&#x4E9;&#x437;&#x434;&#x456; &#x49B;&#x430;&#x439;&#x442;&#x430; &#x435;&#x43D;&#x433;&#x456;&#x437;&#x456;&#x4A3;&#x456;&#x437;." id="ConfirmPassword" name="ConfirmPassword"><span class="text-danger field-validation-valid" data-valmsg-for="ConfirmPassword" data-valmsg-replace="true"></span></div>
+    <button class="btn btn-primary">Аккаунт ашу</button>
+</form>
+
+</main>
+ 
+
+ 
+</body>
+</html>

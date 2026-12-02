@@ -1,0 +1,4 @@
+Applying migration '20261202124632_InitialDirectory'.
+Applying migration '20261202124658_AddStudentAvatar'.
+Database migrations applied.
+Roles and requested accounts are ready.

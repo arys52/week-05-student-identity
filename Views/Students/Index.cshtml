@@ -1,0 +1,16 @@
+@model IReadOnlyList<Student>
+@{ ViewData["Title"] = "Студенттер"; }
+<h1>Студенттер</h1>
+@if (User.IsInRole("Admin"))
+{
+    <a class="btn btn-success mb-3" asp-action="Create">Студент қосу</a>
+}
+<table class="table">
+    <thead><tr><th>Аты мен тегі</th><th>Мамандығы</th><th>Профиль</th></tr></thead>
+    <tbody>
+    @foreach (var student in Model)
+    {
+        <tr><td>@student.FirstName @student.LastName</td><td>@student.Specialty</td><td><a asp-action="Details" asp-route-id="@student.Id">Ашу</a></td></tr>
+    }
+    </tbody>
+</table>
